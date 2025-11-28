@@ -1,0 +1,375 @@
+body{
+    font-size: 14px;
+    background-size: cover;
+    margin: 0;
+}
+
+.navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logoContainer{
+    display: flex;
+    align-items: left;
+    text-decoration: none;
+}
+.mainLogo{
+    height: 60px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.brandTextMain{
+    font-size: 28px;
+    margin-top: 18px;
+    margin-left: 10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    text-decoration: none;
+}
+.btn.btnSearch{
+    background-color: black;
+    color: white;
+}
+
+.btn.btnLogout{
+    background-color: black;
+    color: white;
+}
+
+.btnSearch:hover{
+    background-color: grey;
+    color: white;
+}
+.profileIcon{
+    display: flex;
+    height: 35px;
+    /*margin-right: 20px;*/
+}
+
+.cartIcon{
+    display: flex;
+    height: 40px;
+    /*margin-right: 20px;*/
+}
+
+.profileAndCart {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    flex: 0 0 auto;
+}
+
+.searchContainer{
+    display: flex;
+    align-items: center;
+    margin-right: 30px;
+    min-width: 0;
+}
+
+.searchDiv {
+    /*display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    justify-content: flex-end;
+    flex: 1 1 auto;*/
+    min-width: 0; 
+}
+
+.form-control{
+    width: 400px;
+}
+
+.categoryLink{
+    text-decoration: none;
+    display: inline-block;  
+    color: black;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding: 0px 25px 5px 25px
+}
+
+.categoryDiv{
+    display: flex;
+    gap: 15px;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+}
+
+.carousel-image {
+    height: 520px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.quoteHead{
+    font-size: 50px;
+    text-align: left;
+    text-shadow: black 2px 2px 20px;
+}
+
+.saidBy{
+    font-size: 20px;
+    text-align: left;
+    text-shadow: black 2px 2px 20px;
+}
+
+.categoryCarouselWrapper{
+    margin-top: 9rem;
+    position: relative;
+    white-space: nowrap;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-x: auto;
+}
+
+.curatorCarouselWrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(0,0,0,0.1);
+    padding-bottom: 10px;
+    transition: transform .2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+}
+
+.productImage {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.products-prev,
+.products-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: none;
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.products-prev { left: -20px; }
+.products-next { right: -20px; }
+
+.productTag{
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+.whyBuyArt{
+    background-image: url("/public/pictures/1996.jpg");
+    color: white;
+}
+.artFooter{
+    background-color: rgb(45, 43, 43);
+    color: white;
+}
+.brandTextFoot{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;   
+    font-size: 28px;
+    margin-top: 18px;
+    margin-left: 10px;
+}
+.footer-linkElem a{
+    text-decoration: none;
+    color: white;
+}
+
+/*for login page*/
+
+.loginHead{
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 50px;
+}
+
+.loginDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    max-width: 420px;
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    z-index: 2;
+}
+
+.formControlLogin {
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.extra-links {
+    text-align: center;
+    margin-top: 18px;
+}
+
+.mainLogoLogin{
+    height: 60px;
+    margin-top: 20px;
+}
+
+.brandTextLogin{
+    font-size: 28px;
+    margin-top: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    text-decoration: none;
+}
+
+.adminLoginContainer{
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background: url("/public/pictures/Loginbackdrop.jpg") center/cover no-repeat;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.loginContainer{
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background: url("/public/pictures/adminloginbackdrop.jpeg") center/cover no-repeat;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.adminLoginHead{
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 50px;
+    z-index: 2;
+}
+
+.adminLoginContainer::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45); /* adjust darkness 0.2–0.6 */
+    z-index: 1;
+}
+
+.loginHead{
+    display: flex;
+    color: black;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 2;
+}
+
+/*signup page*/
+
+.signupDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    max-width: 420px;
+    background: rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    z-index: 2;
+}
+
+@media (max-width: 876px){
+    .categoryDiv{
+        justify-content: center;
+        flex-wrap: wrap;
+        white-space: initial;
+    }
+    .form-control{
+        width: 250px;
+    }
+    .mainLogo{
+        height: 40px;
+        margin-left: 20px;
+        margin-top: 20px;
+    }
+    .brandTextMain{
+        font-size: 18.5px;
+        margin-top: 20px;
+        margin-left: 10px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: black;
+        text-decoration: none;
+    }
+    .categoryCarouselWrapper{
+        margin-top: 8rem;
+    }
+}
+
+
+@media (max-width: 917px){
+    .categoryCarouselWrapper{
+        position: relative;
+        width: 100%;
+        overflow: visible;
+    }
+    #category-list, .categoryDiv{
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scroll-behavior: smooth;
+        min-width: 100px
+    }
+    .categoryLink{
+        display: inline-flex;
+        flex: 0 0 auto;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        align-items: center;
+        border-radius: 6px;
+        border: 1px solid black;
+        justify-content: center;
+        min-width: 100px;
+        margin: 0px 10px 10px 10px;
+    }
+    .cat-prev, .cat-next{
+        display: inline-flex;
+        position: absolute;
+        z-index: 10;
+        justify-content: center;
+        align-items: center;
+        top: 50%
+    }
+}

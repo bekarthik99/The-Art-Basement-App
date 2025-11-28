@@ -1,0 +1,332 @@
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="logoContainer navbar-brand d-flex align-items-center" href="">
+        <img class="mainLogo" src="/public/pictures/TAB Logo new.png" alt="Logo">
+        <h2 class="brandTextMain">The Art<br>Basement</h2>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse align-items-center" id="mainNavbar">
+
+      <div class="ms-auto my-2 my-lg-0 searchDiv d-flex w-100 w-lg-auto justify-content-lg-end justify-content-center">
+        <form class="d-flex searchContainer">
+            <input class="form-control me-2" name="search" placeholder="Search">
+            <button class="btn btnSearch" type="submit">Search</button>
+        </form>
+      </div>
+
+      <div class="w-100 d-flex justify-content-lg-end justify-content-end mt-3 mt-lg-0">
+
+        <div class="d-flex flex-row align-items-center gap-3">
+
+          <div class="profileAndCart d-flex align-items-center gap-3">
+            <a class="userProfileModalBtn"
+            data-bs-toggle="modal"
+            data-bs-target="#userProfileModal"
+            data-firstname="{{user.firstname}}"
+            data-lastname="{{user.lastname}}"
+            data-email="{{user.email}}"
+            ><img class="profileIcon" src="/public/pictures/profileLogo.png" alt="profile"></a>
+            <a href="#"><img class="cartIcon" src="/public/pictures/shopping-cart-logo-icon-shopping-cart-1c4ece4192d9f2bff2f57c678a709e5f.png" alt="cart"></a>
+          </div>
+
+          <form action="/users/logout">
+            <button type="submit" class="btn btnLogout">Logout</button>
+          </form>
+
+        </div>
+    </div>
+  </div>
+</nav>
+<div class="categoryCarouselWrapper container-fluid">
+    <div id="category-list" class="categoryDiv container-fluid d-flex flex-wrap justify-content-center">
+            <a class="categoryLink" href="">Paintings</a>
+            <a class="categoryLink" href="">Photography</a>
+            <a class="categoryLink" href="">Sculptures</a>
+            <a class="categoryLink" href="">Drawings</a>
+            <a class="categoryLink" href="">Prints</a>
+            <a class="categoryLink" href="">Clothings</a>
+            <a class="categoryLink" href="">Pottery</a>
+    </div>
+</div>
+<section class="artCarousel mt-3"> 
+    <div id="artWorkCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000" data-bs-pause="hover">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img class="carousel-image" src="/public/pictures/clayandhandbw.jpg" alt="pottery">
+                <div class="carousel-caption">
+                    <h3 class="quoteHead">Creativity takes courage.</h3>
+                    <p class="saidBy">Henry Matisse</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img class="carousel-image" src="/public/pictures/abstractColors.jpg" alt="oil painting">
+                <div class="carousel-caption">
+                    <h3 class="quoteHead">Painting is just another way of keeping a diary</h3>
+                    <p class="saidBy">Pablo Picasso</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img class="carousel-image" src="/public/pictures/clayandhand.jpg" alt="pottery">
+                <div class="carousel-caption">
+                    <h3 class="quoteHead">Art is never finished, only abandoned</h3>
+                    <p class="saidBy"> Leonardo Da Vinci</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img class="carousel-image" src="/public/pictures/1996.jpg" alt="painting">
+                <div class="carousel-caption">
+                    <h3 class="quoteHead">Everything has its beauty, but not everyone sees it.</h3>
+                    <p class="saidBy">Andy Warhol</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img class="carousel-image" src="/public/pictures/flowerart.jpg" alt="flower art">
+                <div class="carousel-caption">
+                    <h3 class="quoteHead">I invent nothing, I rediscover.</h3>
+                    <p class="saidBy">Auguste Rodin</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img class="carousel-image" src="/public/pictures/bwphotocorridor.jpg" alt="black and white photograph">
+                <div class="carousel-caption">
+                    <h3 class="quoteHead">I am seeking. I am striving. I am in it with all my heart.</h3>
+                    <p class="saidBy">Vincent van Gogh</p>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#artWorkCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#artWorkCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+    </div>
+</section>
+<section class="curatorsFavSection mt-4">
+    <div class="container position-relative">
+        <div class="d-flex align-items-center flex-column">
+            <h2 class="curatorsHead mt-3">Curator's favorites</h2>
+            <div id="curatorCarousel" class="carousel slide w-100 mt-5">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#curatorCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#curatorCarousel" data-bs-slide-to="1"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-10 col-md-6 col-lg-3 mb-4">
+                                <a class="productTag" href="">
+                                    <div class="product-card">
+                                        <img class="productImage" src="/public/pictures/coupleincity.jpg">
+                                        <h5 class="productTitle mt-2 ms-2">Couple in the city</h5>
+                                        <p class="prod-desc ms-2">Painting by Dorothy Everett</p>
+                                        <h5 class="productPrice ms-2">₹2799</h5>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-10 col-md-6 col-lg-3 mb-4">
+                                <a class="productTag" href="">
+                                    <div class="product-card">
+                                        <img class="productImage" src="/public/pictures/flowerart.jpg">
+                                        <h5 class="productTitle mt-2 ms-2">Rose Flower Bouquet</h5>
+                                        <p class="prod-desc ms-2">Bouquet by Thomas Rivers</p>
+                                        <h5 class="productPrice ms-2">₹2000</h5>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-10 col-md-6 col-lg-3 mb-4">
+                                <a class="productTag" href="">
+                                    <div class="product-card">
+                                        <img class="productImage" src="/public/pictures/jug and cup.jpg">
+                                        <h5 class="productTitle mt-2 ms-2">ceramic tableware</h5>
+                                        <p class="prod-desc ms-2">Ceramic jug and cup combo by Wallace Santana</p>
+                                        <h5 class="productPrice ms-2">₹4999</h5>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-10 col-md-6 col-lg-3 mb-4">
+                                <a class="productTag" href="">
+                                    <div class="product-card">
+                                        <img class="productImage" src="/public/pictures/decor combo.jpg">
+                                        <h5 class="productTitle mt-2 ms-2">Wall Decor</h5>
+                                        <p class="prod-desc ms-2">By Bennie Richmond</p>
+                                        <h5 class="productPrice ms-2">₹4900</h5>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-10 col-md-6 col-lg-3 mb-4">
+                                <a class="productTag" href="">
+                                    <div class="product-card">
+                                        <img class="productImage" src="/public/pictures/light paiting photo.jpg">
+                                        <h5 class="productTitle mt-2 ms-2">Painting with lights</h5>
+                                        <p class="prod-desc ms-2">Light painting Photography by Lori Anderson</p>
+                                        <h5 class="productPrice ms-2">₹3500</h5>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-10 col-md-6 col-lg-3 mb-4">
+                                <a class="productTag" href="">
+                                    <div class="product-card">
+                                        <img class="productImage" src="/public/pictures/jug and plate.jpg">
+                                        <h5 class="productTitle mt-2 ms-2">Earthenware</h5>
+                                        <p class="prod-desc ms-2">Jug and plate combo by Jackie Pineda</p>
+                                        <h5 class="productPrice ms-2">₹2499</h5>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-10 col-md-6 col-lg-3 mb-4">
+                                <a class="productTag" href="">
+                                    <div class="product-card">
+                                        <img class="productImage" src="/public/pictures/oil painting portrait.jpg">
+                                        <h5 class="productTitle mt-2 ms-2">Abstract Colors</h5>
+                                        <p class="prod-desc ms-2">Painting by Araceli Rose</p>
+                                        <h5 class="productPrice ms-2">₹10000</h5>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-10 col-md-6 col-lg-3 mb-4">
+                                <a class="productTag" href="">
+                                    <div class="product-card">
+                                        <img class="productImage" src="/public/pictures/plate painting.jpg">
+                                        <h5 class="productTitle mt-2 ms-2">Hand drawn ceramic plate</h5>
+                                        <p class="prod-desc ms-2">By Kurt Mcconnell</p>
+                                        <h5 class="productPrice ms-2">₹4900</h5>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#curatorCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#curatorCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="whyBuyArt py-5 mt-5">
+    <div class="container">
+        <h2 class="text-center mb-4 why-title">Why Buy Art?</h2>
+        <p class="text-center mb-5 why-subtitle">
+            Art is more than décor — it's expression, emotion, investment, and identity.
+        </p>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="why-card p-4">
+                    <h4 class="why-head">✨ Express Yourself</h4>
+                    <p class="why-text">Art reflects your personality and adds soul to your living spaces.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="why-card p-4">
+                    <h4 class="why-head">🎨 Support Artists</h4>
+                    <p class="why-text">Every purchase supports creators and keeps artistic culture alive.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="why-card p-4">
+                    <h4 class="why-head">💎 Timeless Investment</h4>
+                    <p class="why-text">Quality art holds emotional and financial value over time.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="artFooter pt-5 pb-4">
+    <div class="container">
+
+        <div class="row align-items-start">
+
+            <div class="col-md-4 mb-4">
+                <a class="logoContainer navbar-brand d-flex align-items-center" href="">
+                    <img class="mainLogo" src="/public/pictures/TAB Logo new.png" alt="Logo">
+                    <h2 class="brandTextFoot">The Art<br>Basement</h2>
+                </a>
+                <p class="footer-about mt-3">
+                    Curated artwork crafted with passion.  
+                    Bringing emotion, creativity, and beauty into everyday spaces.
+                </p>
+            </div>
+
+            <div class="col-md-2 mb-4">
+                <h5 class="footer-head">Quick Links</h5>
+                <ul class="footer-links">
+                    <li class="footer-linkElem"><a href="#">Home</a></li>
+                    <li class="footer-linkElem"><a href="#">Shop</a></li>
+                    <li class="footer-linkElem"><a href="#">Curator's Picks</a></li>
+                    <li class="footer-linkElem"><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2 mb-4">
+                <h5 class="footer-head">Support</h5>
+                <ul class="footer-links">
+                    <li class="footer-linkElem"><a href="#">FAQs</a></li>
+                    <li class="footer-linkElem"><a href="#">Returns</a></li>
+                    <li class="footer-linkElem"><a href="#">Shipping</a></li>
+                    <li class="footer-linkElem"><a href="#">Terms & Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h5 class="footer-head">Follow Us</h5>
+                <div class="footer-socials mt-3">
+                    <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+                    <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <hr class="footer-divider">
+
+        <p class="text-center footer-copy mb-0">
+            © 2025 The Art Basement. All rights reserved.
+        </p>
+
+    </div>
+</footer>
+<div class="modal fade" id="userProfileModal">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="btn-close" data-bs-dismiss="modal"></div>
+            <div class="modal-head">
+                <h3>User Details</h3>
+            </div>
+            <div>
+                <img class="profileIcon" src="/public/pictures/profileLogo.png" alt="profile">
+                <h4 id="userNamePlace"></h4>
+                <p id="emailPlace"></p>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    document.querySelectorAll(".userProfileModalBtn").forEach(btn=>{
+        btn.addEventListener("click", function(e){
+            let btn = e.currentTarget;
+            let firstname = btn.dataset.firstname;
+            let lastname = btn.dataset.lastname;
+            let fullName = firstname+" "+lastname;
+            let email = btn.dataset.email;
+            document.getElementById("userNamePlace").innerText = fullName;
+            document.getElementById("emailPlace").innerText = email;
+        })
+    })
+</script>

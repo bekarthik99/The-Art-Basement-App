@@ -1,0 +1,53 @@
+<div class="loginContainer d-flex align-items-center justify-content-center flx-column">
+    <h1 class="loginHead">Create New Account</h1>
+    {{#if message}}
+        <div class="alert alert-warning">{{message}}</div>
+    {{/if}}
+    <div class="signupDiv mt-2">
+        <div class="logoAndBranding">
+            <img class="mainLogoLogin" src="/public/pictures/TAB Logo new.png" alt="The Art Basement Logo">
+            <h2 class="brandTextLogin">The Art<br>Basement</h2>
+        </div>
+        <form action="/users/register" method="post">
+            <div class="mb-3 ms-5">
+                <label class="formLabel mb-1">First Name</label>
+                <input id="firstname" type="text" name="firstname" class="formControlLogin" placeholder="Enter your first name">  
+            </div>
+            <div class="mb-3 ms-5">
+                <label class="formLabel mb-1">Last Name</label>
+                <input id="lastname" type="text" name="lastname" class="formControlLogin" placeholder="Enter your last name">  
+            </div>
+            <div class="mb-3 ms-5">
+                <label class="formLabel mb-1">Email</label>
+                <input id="email" type="email" name="email" class="formControlLogin" placeholder="Enter your email">  
+            </div>
+            <div class="mb-3 ms-5">
+                <label class="formLabel mb-1">Password</label>
+                <input id="password" type="password" name="password" class="formControlLogin" placeholder="Enter your password">  
+            </div>
+            <button type="submit" class="btn btn-dark mt-1 ms-5 mb-2">Signup</button><br>
+            <div class="ms-5 mt-1">
+                <a href="/users/login" class="text-decoration-none">already have an account?</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function(){
+        const form = document.querySelector("form");
+        form.addEventListener("submit", function(e){
+            let email = document.getElementById("email").value.trim();
+            let password = document.getElementById("password").value.trim();
+            let firstname = document.getElementById("firstname").value.trim();
+            let lastname = document.getElementById("lastname").value.trim();
+            if(!email || !password || !firstname || !lastname){
+                e.preventDefault();
+                alert("All fields are required.");
+            }else if(password.length<8){
+                e.preventDefault();
+                alert("Password must be at least 8 characters");
+            }
+        })
+    })
+</script>
